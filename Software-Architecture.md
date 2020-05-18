@@ -26,7 +26,7 @@ POC:
 Tier: Logical separation of components in an application/service
 
 * **Single-tier Application**: where all components (ex: UI, backend logic & database) reside in one machine.
-   examples: MS office, editing softwares, desktop apps
+   examples: MS office, editing softwares, desktop apps.
 Advantages:
 * No network latency as every component resides in one machine
 * Fast and easy to retrieve data
