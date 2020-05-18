@@ -1,9 +1,13 @@
-# Welcome to the WebApplication-and-SoftwareArchitecture wiki!
+# Welcome to the SoftwareArchitecture wiki!
 
 ### Topics
 * architectural styles : client-server, microservices, peer to peer decentralized architecture
 * data flow in a web application
 * scalability and high availability
+
+
+***
+
 
 ## Software Development Process:
 1. Requirement Gathering and Analysis
@@ -18,8 +22,8 @@ POC:
 * We get an insight into the pros and cons of the tech, performance or other technical limitations if any.
 * It helps with the learning curve if we’re working with completely new tech, also the non-technical people like the product owners, stakeholders have something concrete to play with & to base their further decisions on.
 
-###  Tires in Software Architecture:
-Tire: Logical seperation of components in an application/service
+###  Tiers in Software Architecture:
+Tier: Logical separation of components in an application/service
 
 * Single-tier Application: where all components (ex: UI, backend logic & database) reside in one machine.
    examples: MS office, editing softwares, desktop apps
@@ -33,7 +37,20 @@ Disadvantages:
 * Vulnerable and low security for business.
 * Performance and appearance might not be efficient as it depends on the user's machine.
 
-* Two-tire Application: involves a client (machine for - UI & business logic) and a server (machine - database) 
+* Two-tier Application: involves a client (machine for - UI & business logic) and a server (machine - database) 
+Examples: Planner or productivity or games app
+Advantages:
+* fewer network calls to the backend server (as UI and code reside in the same machine, results in low latency of the application). (also no major harm if code is accessed by the user). A call is made to the database only when user is done with his changes and wants to save it.
+* economical (as there will be fewer server calls).
+
+* Three-tier Applications: 3 separate machines for UI, backend code and database. (popular in industry)
+Example: Blogs, news websites.
+
+* N-tier Applications: has more than 3 components
+Example: Instagram, Uber, Facebook
+Reason for N-tiers is due to the following 2 principles:
+     * Single Responsibility Principle : giving only one responsibility for a component and making it flawless.
+     * Separation of Concerns: Concerning only about that component's work.
 
 
 
