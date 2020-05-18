@@ -25,7 +25,7 @@ POC:
 ###  Tiers in Software Architecture:
 Tier: Logical separation of components in an application/service
 
-### **Single-tier Application**: ### where all components (ex: UI, backend logic & database) reside in one machine.
+### **Single-tier Application**: where all components (ex: UI, backend logic & database) reside in one machine.
    examples: MS office, editing softwares, desktop apps.
 
 _Advantages:_
