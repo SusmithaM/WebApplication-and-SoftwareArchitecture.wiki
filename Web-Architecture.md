@@ -26,4 +26,3 @@ WWW uses this request-response HTTP protocol for exchanging data.
 * Client-Server communication happens over HTTP.REST API acts as an interface and takes advantage of HTTP methodologies to provide communication between its client and server.
 * It improves the performance by enabling the servers to cache the response.
 
-![REST API](https://www.educative.io/api/collection/6064040858091520/6411938009448448/page/6353247012913152/image/6125166331428864)
