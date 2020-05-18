@@ -52,8 +52,8 @@ Example: Blogs, news websites.
 Example: Instagram, Uber, Facebook
 
 Reason for N-tiers is due to the following 2 principles:
-     * Single Responsibility Principle : giving only one responsibility for a component and making it flawless.
-     * Separation of Concerns: Concerning only about that component's work.
+* Single Responsibility Principle : giving only one responsibility for a component and making it flawless.
+* Separation of Concerns: Concerning only about that component's work.
 
 
 
