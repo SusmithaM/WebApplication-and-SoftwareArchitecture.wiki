@@ -50,6 +50,7 @@ Example: Blogs, news websites.
 
 ### **N-tier Applications**: has more than 3 components
 Example: Instagram, Uber, Facebook
+other components include: cache, message queue etc.
 
 Reason for N-tiers is due to the following 2 principles:
 * Single Responsibility Principle : giving only one responsibility for a component and making it flawless.
