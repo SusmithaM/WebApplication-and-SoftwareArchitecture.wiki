@@ -1,6 +1,6 @@
-Welcome to the WebApplication-and-SoftwareArchitecture wiki!
+# Welcome to the WebApplication-and-SoftwareArchitecture wiki!
 
-Topics
+### Topics
 * architectural styles : client-server, microservices, peer to peer decentralized architecture
 * data flow in a web application
 * scalability and high availability
@@ -20,6 +20,24 @@ POC:
 
 ###  Tires in Software Architecture:
 Tire: Logical seperation of components in an application/service
+
+* Single-tier Application: where all components (ex: UI, backend logic & database) reside in one machine.
+   examples: MS office, editing softwares, desktop apps
+Advantages:
+* No network latency as every component resides in one machine
+* Fast and easy to retrieve data
+* ensures data safety, as data doesn't flow outside the machine
+
+Disadvantages:
+* No control over the application
+* Vulnerable and low security for business.
+* Performance and appearance might not be efficient as it depends on the user's machine.
+
+* Two-tire Application: involves a client (machine for - UI & business logic) and a server (machine - database) 
+
+
+
+
 
  
 
