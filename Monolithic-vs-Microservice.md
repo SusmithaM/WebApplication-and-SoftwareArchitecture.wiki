@@ -24,6 +24,11 @@ Microservice architecture follows Single Responsibility and Separation of Concer
 ### Cons:
 * Needs additional components like Apache Zookeeper, a distributed tracing service for monitoring the nodes.
 * Lack of Strong consistency. Things get eventually consistent due to distributed environment.
+* Architecture complexity increases.
 
-
-[LinkedIn journey from Monolithic to Microservices.](https://engineering.linkedin.com/architecture/brief-history-scaling-linkedin)
+## Trade-off stories:
+* [LinkedIn journey from Monolithic to Microservices.](https://engineering.linkedin.com/architecture/brief-history-scaling-linkedin)
+* [Centrifuge: A microservice to monolithic](https://segment.com/blog/introducing-centrifuge/)
+* [Segment: Goodbye to microservice](https://segment.com/blog/goodbye-microservices/)
+* [Istio: When Not To Do Microservice](https://segment.com/blog/goodbye-microservices/)
+* [Are Microservices still worth?](https://www.youtube.com/watch?v=sZd4xTQlrIE&t=44s)
