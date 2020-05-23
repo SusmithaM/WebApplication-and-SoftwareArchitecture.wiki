@@ -19,10 +19,11 @@ Microservice architecture follows Single Responsibility and Separation of Concer
 * Every service ideally has a separate database (loosely coupled)
 * Microservice architecture is inherently designed to scale.
 * No Single points of failure or system bottlenecks.
-
-
-[[IMG_0079.jpg]]
-
+* Every component interacts with each other via a REST API Gateway interface. (Leverage the Heterogeneous Technologies).
+* Works best for complex services which expects more traffic loads.
+### Cons:
+* Needs additional components like Apache Zookeeper, a distributed tracing service for monitoring the nodes.
+* Lack of Strong consistency. Things get eventually consistent due to distributed environment.
 
 
 [LinkedIn journey from Monolithic to Microservices.](https://engineering.linkedin.com/architecture/brief-history-scaling-linkedin)
