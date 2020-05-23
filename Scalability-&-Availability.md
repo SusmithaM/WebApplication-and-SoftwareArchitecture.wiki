@@ -10,8 +10,7 @@ Time taken by a request to process (how long) or The time taken for a packet to 
 eg: <x> ms
 * **Network Latency**: Amount of time that the network takes to send data from source to destination. When load increase, the network should be able to handle all the requests without change to latency.
 * **Application Latency**: Time taken by the application to process the request.
-
-There are more than a few ways to cut down the application latency. The first step is to run stress & load tests on the application & scan for the bottlenecks that slow down the system as a whole
+Application Latency can be achieved by running stress & load tests on the application & scan for the bottlenecks that slow down the system as a whole.
 
 When latency and throughput have a minimum presence, they aren’t much of a problem. However, the moment latency gets too high or throughput falls, then your network is going to grind to a halt. This is the point at which services will start to perform sluggishly as packets fail to reach their destination at a speed that can sustain the full operation of your network.
 
