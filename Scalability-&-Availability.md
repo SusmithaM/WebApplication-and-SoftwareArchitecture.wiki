@@ -32,12 +32,12 @@ Testing the scalability by running load tests which takes different parameters i
 ### Availability:
 The ability if the system to stay online despite of having network failures at its infrastructure level. This feature is a must in today's online industry.
 High Availability is maintained by making :
-* (systems) fault-tolerant: To achieve high availability a service is broken down into several microservices of different features, in that way even if 1 microservice goes down the others will still be up and running.
+* (systems) **fault-tolerant**: To achieve high availability a service is broken down into several microservices of different features, in that way even if 1 microservice goes down the others will still be up and running.
 Fail soft: where a part of application may go down but the entire application is still up and running.
-* (components) redundant: Duplicating a server's components and keeping them on stand-by to take over incase an active instance goes down. (fail-safe/backup mechanism) (Active-Passive High Availability mode)
-* Replication: Having a number of similar nodes running the workload together. No passive instances. When one or more nodes go down, others bear the load. (Active-Active High Availability mode)
+* (components) **redundant**: Duplicating a server's components and keeping them on stand-by to take over incase an active instance goes down. (fail-safe/backup mechanism) (Active-Passive High Availability mode)
+* **Replication**: Having a number of similar nodes running the workload together. No passive instances. When one or more nodes go down, others bear the load. (Active-Active High Availability mode)
 
-High Availability Cluster: (Fail-over cluster): contains a set of nodes which are connected with a private network called Heartbeat network, that continuously monitors each node's health and status.
+**High Availability Cluster**: (Fail-over cluster): contains a set of nodes which are connected with a private network called Heartbeat network, that continuously monitors each node's health and status.
 Multiple HA clusters run together in one geographical zone ensuring minimum downtime & continual service.
 - Avoids single point of failures.
 - Shared distributed memory in a High Availability cluster helps to maintain a common state across several nodes running in a cluster.
