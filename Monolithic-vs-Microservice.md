@@ -21,7 +21,7 @@ Microservice architecture follows Single Responsibility and Separation of Concer
 * No Single points of failure or system bottlenecks.
 
 
-
+[[IMG_0079.jpg]]
 
 
 
