@@ -1,11 +1,9 @@
 ## Monolithic: 
 A self-contained, single-tiered application, where the entire application code is in a single codebase.
-
 ### Pros:
 * Simple to build, test and deploy
 * Suitable if the requirements are small and simple and the app is expected to handle limited amount of traffic.
 * Easy handling and monitoring
-
 ### Cons:
 * Regression testing and Continuous deployment becomes tough as even a simple code changes requires to re-test and re-deploy entire application.
 * Highly prone to Single points of failure.
@@ -13,8 +11,18 @@ A self-contained, single-tiered application, where the entire application code i
 * Incompatible to heterogeneous technologies due to single codebase.
 * Not distributed and stateless, therefore not cloud-ready
 
-
 ## Microservice:
-Different modules are responsible for running respective features and tasks of an app.
+Different modules/codebases are responsible for running respective features/tasks that work in conjunction with each other to form a large service.
+Microservice architecture follows Single Responsibility and Separation of Concerns principles.
+### Pros:
+* Easy and clean: app maintenance, feature development, testing and deploying. (different features in different repositories).
+* Every service ideally has a separate database (loosely coupled)
+* Microservice architecture is inherently designed to scale.
+* No Single points of failure or system bottlenecks.
+
+
+
+
+
 
 [LinkedIn journey from Monolithic to Microservices.](https://engineering.linkedin.com/architecture/brief-history-scaling-linkedin)
