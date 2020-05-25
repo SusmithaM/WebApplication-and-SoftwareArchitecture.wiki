@@ -30,4 +30,4 @@ To hold data.
     * Isolation: ensures transactions happen concurrently (multiple transactions can happen at the same time without effecting one another)
     * Durability: guarantees if one transaction is committed, it will remain committed even in case of system failure. This means the completed transactions are stored in non-volatile memory.
     * Every state i.e initial state (A) and the final state(B) in the transaction are consistent and durable. 
-    * A relational database ensures that the system is either in state A or state B at all times. if anything fails, the system goes back to state A.
+    * A relational database ensures that the system is either in state A or state B at all times. If anything fails, the system goes back to state A.
