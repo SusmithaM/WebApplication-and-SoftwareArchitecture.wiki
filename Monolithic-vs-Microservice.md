@@ -38,4 +38,5 @@ Micro frontends are separate loosely coupled components of the user interface of
 * A single slice goes end to end right from the user interface to the database.
 * Every team builds its own user interface component choosing their desired technology and later all these components are integrated together forming the complete user interface of the application. This micro frontend approach averts the need for a dedicated centralized user interface team.
 * Integration takes place in 2 ways:
-* * * dsffg
+    * integrating micro frontends on client side: having unique links to enable the user to navigate from one page to another. Iframes can be used to combine these links within a specific page.
+    * integrating micro frontends on server side: on the user request the complete pre-built page of the website is delivered to the client from the server as opposed to sending individual micro frontends to the client and then having them clubbed there. (helps to cut the load on the client side)
