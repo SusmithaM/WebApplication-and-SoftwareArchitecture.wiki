@@ -32,3 +32,10 @@ Microservice architecture follows Single Responsibility and Separation of Concer
 * [Segment: Goodbye to microservice](https://segment.com/blog/goodbye-microservices/)
 * [Istio: When Not To Do Microservice](https://segment.com/blog/goodbye-microservices/)
 * [Are Microservices still worth?](https://www.youtube.com/watch?v=sZd4xTQlrIE&t=44s)
+
+## Micro Frontends:
+Micro frontends are separate loosely coupled components of the user interface of an application that are developed applying the principles of microservices on the front end. 
+* A single slice goes end to end right from the user interface to the database.
+* Every team builds its own user interface component choosing their desired technology and later all these components are integrated together forming the complete user interface of the application. This micro frontend approach averts the need for a dedicated centralized user interface team.
+* Integration takes place in 2 ways:
+* * * dsffg
